@@ -1,0 +1,13 @@
+D:\amongus_peek\obj\Release\amongus_peek.GeneratedMSBuildEditorConfig.editorconfig
+D:\amongus_peek\obj\Release\amongus_peek.AssemblyInfoInputs.cache
+D:\amongus_peek\obj\Release\amongus_peek.AssemblyInfo.cs
+D:\amongus_peek\obj\Release\amongus_peek.csproj.CoreCompileInputs.cache
+D:\amongus_peek\obj\Release\amongus_peek.csproj.AssemblyReference.cache
+D:\EpicGames\AmongUs\BepInEx\plugins\ImposterPeek\ImposterPeek.deps.json
+D:\EpicGames\AmongUs\BepInEx\plugins\ImposterPeek\ImposterPeek.dll
+D:\EpicGames\AmongUs\BepInEx\plugins\ImposterPeek\ImposterPeek.pdb
+D:\amongus_peek\obj\Release\ImposterPeek.dll
+D:\amongus_peek\obj\Release\refint\ImposterPeek.dll
+D:\amongus_peek\obj\Release\ImposterPeek.pdb
+D:\amongus_peek\obj\Release\ref\ImposterPeek.dll
+D:\amongus_peek\obj\Release\amongus_.60131E6E.Up2Date
